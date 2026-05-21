@@ -1,0 +1,3 @@
+Apple
+<__main__.Product object at 0x000001D54557C550>
+<__main__.Product object at 0x000001D54557C690> 
