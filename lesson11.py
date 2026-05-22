@@ -88,4 +88,3 @@ Notifier = [EmailNotifiler(), SMSNotifiler(), TelegramNotifiler()]
 
 for notifier in Notifier:
     notifier.send("Hello")
-    elnazarzoldumanbetov@gmail.com
